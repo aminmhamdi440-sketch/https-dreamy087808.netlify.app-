@@ -1,0 +1,11 @@
+{
+    "ignore": [
+        "rag/data/*",
+        "uploads/*",
+        "prisma/*.db",
+        "prisma/*.db-journal",
+        "node_modules/*",
+        "*.log"
+    ],
+    "delay": "1000"
+}
